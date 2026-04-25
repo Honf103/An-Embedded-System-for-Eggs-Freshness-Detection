@@ -1,5 +1,6 @@
 # An-Embedded-System-for-Eggs-Freshness-Detection
 This paper is published at ISDS 2024 [📄 Paper](https://link.springer.com/chapter/10.1007/978-981-97-9613-7_4)
+
 Abstract: chicken eggs contain many natural nutrients rich in antioxidants, such as protein, calcium, phosphorus, and iron. Traditional methods to quantify egg freshness, including laborious sorting and chemical analysis, have been widely used with significant errors and sample destruction. This study introduces a non-destructive method for detecting egg freshness using near-infrared spectroscopy and machine learning models. The research successfully developed a portable embedded system device using a multi-spectral sensor and Raspberry Pi 4B microprocessor for non-invasive egg freshness detection. Our non-invasive proposed system for detecting egg quality is created with an affordable price of around 250 US dollar and is an easily carriable device. Some regression methods, such as Multiple Linear Regression and Support Vector Machine, were utilized to predict egg freshness with a coefficient of determination of 0.8. It was also compared with invasive measurements.
 <p align="center">
   <img width="434" height="190" src="https://github.com/user-attachments/assets/4675e069-fab5-427c-8621-dbfecc373f34" />
